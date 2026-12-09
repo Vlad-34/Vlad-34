@@ -1,101 +1,11 @@
 <!-- ### Hi there 👋
 -->
-## ABOUT ME
-As a driven Computer Science graduate, I have a deep interest in Cybersecurity and Software Engineering. My studies and dedication have given me a strong foundation in these fields and their core technologies. I am actively seeking complex problems and opportunities to expand my skills and make a tangible contribution to the industry.
 
-My goal is to apply my technical expertise and desire for growth to contribute to an organization's goals by helping to build and secure modern technology. I am eager to connect with like-minded professionals, share ideas, and collaborate on challenging projects.
 
----
 
-## EDUCATION AND TRAINING
 
-### Master of Engineering (2024 – 2026)
-**Technical University of Cluj-Napoca**
 
-### Bachelor of Engineering (2020 – 2024)
-**Technical University of Cluj-Napoca**
-- Final grade: 10
-- Thesis: Optimization of Urban Spaces: Classification of Electric Scooter Parking Using Deep Learning Techniques
-
-### Full-Stack Development Bootcamp (Mar 2023 – May 2023)
-**msg systems**
-- Developed a strong foundation in full-stack development, using Nest.js, Angular, Dockerized PostgreSQL, and AWS to build reliable and performant applications.
-
-### C2 Proficiency (CPE) (12 Jul 2019)
-**Cambridge Assessment English**
-
----
-
-## WORK EXPERIENCE
-
-### SysAdmin (Jul 2024 – Present)
-**Bosch Romania**, Cluj-Napoca, Romania
-- Performed system-level diagnostics and advanced data recovery to restore corrupted files and reconfigure misbehaving systems.
-- Diagnosed and resolved complex hardware and software issues across workstations and servers to ensure system availability.
-- Managed and diagnosed network connectivity, optimizing settings (e.g., DNS, DHCP, proxy) to maintain stability in a highly restricted environment.
-- Managed the system patching lifecycle, manually remediating vulnerabilities on OS and applications where automated tools failed.
-- Authored and maintained technical documentation and Standard Operating Procedures (SOPs) to standardize incident response.
-
-### DevOps Engineer Intern (Jul 2023 – Aug 2023)
-**Nagarro**, Cluj-Napoca, Romania
-- Implemented automated CI/CD pipelines with Jenkins and Docker, enabling faster system deployments and consistent delivery processes.
-- Deployed Native Android apps via AppCenter, facilitating smooth delivery and user accessibility. Enhanced Angular code quality and maintainability by integrating SonarQube for static code analysis.
-- Provisioned AWS infrastructure as code using Terraform, supporting scalability, reliability, and faster environment setup.
-- Configured robust system monitoring using Prometheus and Grafana, to gain real-time insights and support proactive issue resolution for critical systems.
-- Managed containerized applications using Kubernetes and Helm charts, to maintain high availability and efficient resource utilization across diverse environments.
-
----
-
-## HONOURS AND AWARDS
-
-### NextIng Scholarship (Dec 2024)
-**Technical University of Cluj-Napoca**
-- Awarded the TUCN NextIng Scholarship 2024 for my bachelor thesis, "Optimization of Urban Spaces: Classification of Electric Scooter Parking Using Deep Learning Techniques".
-- My thesis addressed urban space optimization by developing a deep learning solution using a SqueezeNet model trained on a custom dataset to classify and optimize electric scooter parking. I implemented a full-stack application with a user-friendly interface and Firebase backend for real-time communication, ensuring practical usability and support for the end-users.
-- This award is not just a recognition of my academic effort but a validation of my idea and its implementation by leading companies and industry experts. It underscores the real-world potential of my project and the value of using innovative AI solutions to solve urban planning challenges.
-
-### Build IT at Home (Nov 2021)
-**STRATEC Biomedical Romania**
-- Collaboratively developed an AI-driven diabetes prediction system as part of Team Sky.
-- Engineered a robust, scalable solution utilizing a diverse tech stack including Raspberry Pi, Arduino, tkinter, Firebase Admin SDK, and scikit-learn for seamless integration and predictive analytics.
-- Integrated multiple sensors such as Blood Pressure Monitors, Glucometers, and Calipers into a user-friendly point-of-care device, enhancing the system's predictive accuracy and diagnostic capabilities to support comprehensive health assessments.
-
----
-
-## LANGUAGE SKILLS
-- **English**: C2 (Listening, Reading, Writing, Spoken Production, Interaction)
-- **Romanian**: C2 (Listening, Reading, Writing, Spoken Production, Interaction)
-
----
-
-## DIGITAL SKILLS
-
-### Full-Stack Engineering
-- Java, Spring Boot, React, TypeScript, Nest.Js, Angular, SQL, Git
-
-### DevOps Engineering
-- Linux, Docker, Jenkins, Terraform, AWS, Prometheus, Grafana, Kubernetes, Helm
-
----
-
-## MANAGEMENT AND LEADERSHIP SKILLS
-**Student Representative/Year Leader**
-- Informing and inspiring students to become better versions of themselves.
-- Making the voice of my peers heard.
-- Mediating the communication between students and teaching staff.
-
----
-
-## HOBBIES AND INTERESTS
-- Cybersecurity, Data Science, Psychology
-
----
-
-## CONTACT INFORMATION
-- **Email**: [vlad.ursache777@gmail.com](mailto:vlad.ursache777@gmail.com)
-- **LinkedIn**: [https://www.linkedin.com/in/vlad-ursache34/](https://www.linkedin.com/in/vlad-ursache34/)
-- **GitHub**: [https://github.com/Vlad-34](https://github.com/Vlad-34)
-
+ 
 <!--
 **Vlad-34/Vlad-34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
